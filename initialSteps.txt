@@ -1,0 +1,10 @@
+Install : pip install virtualenv
+Run : virtualenv venv
+Activate : venv\Scripts\activate
+
+Now install the dependencies in it.
+
+
+while running app
+Press : Ctrl + Shift + p 
+Then select the python interpreter
